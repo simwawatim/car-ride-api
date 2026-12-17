@@ -1,5 +1,5 @@
-package com.example.carbooking.common;
-
+package com.example.carbooking.common.distance;
+import com.example.carbooking.common.Location;
 import java.math.BigDecimal;
 
 public interface DistanceCalculator {
